@@ -1,5 +1,6 @@
 # Datasets & large data files
 *.csv
+*.npz
 *.parquet
 *.feather
 *.h5
